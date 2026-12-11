@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#F6F4EF"/>
+  <path d="M6 58h52" stroke="#D5CFC2" stroke-width="1"/>
+  <text x="8" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#181715">E</text>
+  <circle cx="49" cy="44" r="5" fill="#C84B31"/>
+</svg>

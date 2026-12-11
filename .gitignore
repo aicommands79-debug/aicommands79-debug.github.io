@@ -1,0 +1,7 @@
+# Design contract and source material stay local.
+design.md
+tools/
+assets/_src/
+assets/_readmes/
+screenshots/
+.playwright-mcp/
